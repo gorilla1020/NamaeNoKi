@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>なまえの木 - 赤ちゃんの名づけ支援アプリ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+            line-height: 1.8;
+            color: #5D4E37;
+            background: linear-gradient(135deg, #FFF8E7 0%, #FFE4EC 50%, #E8F4FD 100%);
+            min-height: 100vh;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px rgba(93, 78, 55, 0.2);
+        }
+        h1 {
+            font-size: 2.5em;
+            color: #5D4E37;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 1.2em;
+            color: #8B7355;
+            margin-bottom: 30px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(93, 78, 55, 0.1);
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #5D4E37;
+            margin-bottom: 20px;
+            font-size: 1.3em;
+        }
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        .feature-icon {
+            font-size: 1.5em;
+            margin-right: 15px;
+        }
+        .feature-text h3 {
+            color: #5D4E37;
+            font-size: 1em;
+            margin-bottom: 5px;
+        }
+        .feature-text p {
+            color: #8B7355;
+            font-size: 0.9em;
+        }
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #8B7355;
+        }
+        .footer a {
+            color: #FFB6C1;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFB6C1 0%, #FF99A8 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(255, 182, 193, 0.4);
+            transition: transform 0.2s;
+        }
+        .download-btn:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>なまえの木</h1>
+        <p class="tagline">赤ちゃんの名づけ支援・姓名判断アプリ</p>
+        <a href="#" class="download-btn">App Storeでダウンロード</a>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2>主な機能</h2>
+
+            <div class="feature">
+                <span class="feature-icon">✨</span>
+                <div class="feature-text">
+                    <h3>名前候補の自動生成</h3>
+                    <p>苗字と希望する読み・文字数を入力するだけで、画数バランスの良い名前候補を提案します。</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">🔍</span>
+                <div class="feature-text">
+                    <h3>名前チェック</h3>
+                    <p>考えている名前の五格（天格・人格・地格・外格・総格）を診断できます。</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">👑</span>
+                <div class="feature-text">
+                    <h3>人気名前ランキング</h3>
+                    <p>2025年の男女別人気名前TOP10を確認できます。</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">❤️</span>
+                <div class="feature-text">
+                    <h3>お気に入り保存</h3>
+                    <p>気になる名前を保存して、後から比較検討できます。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>五格とは</h2>
+            <p style="color: #8B7355;">姓名の画数から算出される5つの運勢指標です。</p>
+            <ul style="color: #8B7355; margin-left: 20px; margin-top: 10px;">
+                <li><strong>天格</strong>：家系の運勢</li>
+                <li><strong>人格</strong>：性格や才能</li>
+                <li><strong>地格</strong>：幼少期の運勢</li>
+                <li><strong>外格</strong>：対人関係</li>
+                <li><strong>総格</strong>：生涯の運勢</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p><a href="privacy-policy.html">プライバシーポリシー</a></p>
+        <p style="margin-top: 20px;">&copy; 2025 なまえの木</p>
+    </div>
+</body>
+</html>
